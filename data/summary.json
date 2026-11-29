@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1795947755,
+ "updated": 1795948055,
  "name": "Stux.Games Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 565,
-   "checked_at": 1795947754,
+   "ms": 612,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1795767302,
     "from": "degraded",
@@ -26,17 +26,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 743,
+    "24h": 758,
     "7d": 607,
     "30d": 543,
     "90d": 547,
     "all": 547
    },
    "totals": {
-    "checks": 1675,
-    "available": 1675,
-    "ms_sum": 916937,
-    "ms_n": 1675,
+    "checks": 1676,
+    "available": 1676,
+    "ms_sum": 917549,
+    "ms_n": 1676,
     "first": 1791482215
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://games.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 495,
-   "checked_at": 1795947754,
+   "ms": 119,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -62,17 +62,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 175,
+    "24h": 168,
     "7d": 189,
     "30d": 223,
     "90d": 223,
     "all": 223
    },
    "totals": {
-    "checks": 594,
-    "available": 594,
-    "ms_sum": 132300,
-    "ms_n": 594,
+    "checks": 595,
+    "available": 595,
+    "ms_sum": 132419,
+    "ms_n": 595,
     "first": 1794001692
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://purrxel-flow.stux.games/api/health",
    "status": "up",
    "code": 200,
-   "ms": 1023,
-   "checked_at": 1795947754,
+   "ms": 956,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1794777171,
     "from": null,
@@ -98,17 +98,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 1269,
+    "24h": 1275,
     "7d": 908,
     "30d": 910,
     "90d": 910,
     "all": 910
    },
    "totals": {
-    "checks": 329,
-    "available": 329,
-    "ms_sum": 299294,
-    "ms_n": 329,
+    "checks": 330,
+    "available": 330,
+    "ms_sum": 300250,
+    "ms_n": 330,
     "first": 1794777171
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://global.media.stux.games/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 525,
-   "checked_at": 1795947754,
+   "ms": 521,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1791482215,
     "from": null,
@@ -134,17 +134,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 289,
-    "7d": 336,
-    "30d": 337,
+    "24h": 305,
+    "7d": 337,
+    "30d": 338,
     "90d": 391,
     "all": 391
    },
    "totals": {
-    "checks": 1675,
-    "available": 1675,
-    "ms_sum": 654341,
-    "ms_n": 1675,
+    "checks": 1676,
+    "available": 1676,
+    "ms_sum": 654862,
+    "ms_n": 1676,
     "first": 1791482215
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://gamepage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 531,
-   "checked_at": 1795947754,
+   "ms": 223,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -170,17 +170,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 200,
+    "24h": 192,
     "7d": 191,
     "30d": 217,
     "90d": 217,
     "all": 217
    },
    "totals": {
-    "checks": 594,
-    "available": 594,
-    "ms_sum": 128821,
-    "ms_n": 594,
+    "checks": 595,
+    "available": 595,
+    "ms_sum": 129044,
+    "ms_n": 595,
     "first": 1794001692
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://soonpage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 441,
-   "checked_at": 1795947754,
+   "ms": 333,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 217,
-    "7d": 198,
+    "24h": 224,
+    "7d": 199,
     "30d": 222,
     "90d": 222,
     "all": 222
    },
    "totals": {
-    "checks": 594,
-    "available": 594,
-    "ms_sum": 131694,
-    "ms_n": 594,
+    "checks": 595,
+    "available": 595,
+    "ms_sum": 132027,
+    "ms_n": 595,
     "first": 1794001692
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://maintenancepage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 389,
-   "checked_at": 1795947754,
+   "ms": 166,
+   "checked_at": 1795948054,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -242,17 +242,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 197,
+    "24h": 198,
     "7d": 193,
     "30d": 219,
     "90d": 219,
     "all": 219
    },
    "totals": {
-    "checks": 594,
-    "available": 594,
-    "ms_sum": 130374,
-    "ms_n": 594,
+    "checks": 595,
+    "available": 595,
+    "ms_sum": 130540,
+    "ms_n": 595,
     "first": 1794001692
    },
    "incident": null
