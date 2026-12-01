@@ -1,3 +1,4 @@
 {"monitor":"stux-games-media-cdn","month":"2026-12","fields":["t","status","code","ms"],"checks":[
-[1796121812,"up",200,717]
+[1796121812,"up",200,717],
+[1796122112,"up",200,97]
 ]}
