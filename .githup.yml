@@ -40,13 +40,16 @@ groups:
       - name: Stux.Games
         url: https://stux.games/
         description: The Stux.Games homepage
+      - name: Stux.Games Arcade
+        url: https://arcade.stux.games/
+        description: The arcade cabinet of every Stux.Games game
 
   - name: Games
     description: The Stux.Games games you can play.
     monitors:
       - name: Purrxel Parade
         slug: purrxel-flow   # kept from its old name, Purrxel Flow, so its uptime history carries on
-        url: https://purrxel-parade.stux.games/api/health
+        url: https://parade.purrxel.net/api/health
         description: The cosy snake-cat puzzle game (its health check)
 
   - name: Shared
