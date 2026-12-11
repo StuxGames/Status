@@ -47,8 +47,9 @@ groups:
   - name: Games
     description: The Stux.Games games you can play.
     monitors:
-      - name: Purrxel Flow
-        url: https://purrxel-flow.stux.games/api/health
+      - name: Purrxel Parade
+        slug: purrxel-flow   # kept from its old name, Purrxel Flow, so its uptime history carries on
+        url: https://purrxel-parade.stux.games/api/health
         description: The cosy snake-cat puzzle game (its health check)
 
   - name: Shared
