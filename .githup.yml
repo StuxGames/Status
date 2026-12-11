@@ -5,14 +5,14 @@
 site:
   name: Stux.Games Status
   description: Live status of Stux.Games' sites and servers, checked regularly.
-  # Its own badge icon (the Stux.Games mark with a heartbeat badge), as on games.stux.games.
-  logo: https://games.stux.games/assets/img/games/stux-games-status.png
-  favicon: https://games.stux.games/assets/img/games/stux-games-status.png
+  # Its own badge icon (the Stux.Games mark with a heartbeat badge), as on stux.games.
+  logo: https://stux.games/assets/img/games/stux-games-status.png
+  favicon: https://stux.games/assets/img/games/stux-games-status.png
   accent: "#FFBA1A"
   url: https://status.stux.games/
   footer_links:
-    - label: Stux.Games Games
-      url: https://games.stux.games/
+    - label: Stux.Games
+      url: https://stux.games/
     - label: Report a problem
       url: https://github.com/StuxGames/Status/issues/new
 
@@ -40,9 +40,6 @@ groups:
       - name: Stux.Games
         url: https://stux.games/
         description: The Stux.Games homepage
-      - name: Stux.Games Games
-        url: https://games.stux.games/
-        description: The directory of Stux.Games' games and server tools
 
   - name: Games
     description: The Stux.Games games you can play.
