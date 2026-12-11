@@ -4,6 +4,18 @@ All notable changes to Stux.Games' status page (status.stux.games) are documente
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.11-1
+
+### Changed
+
+- The status page's logo, favicon and footer link now come from stux.games instead of games.stux.games, and the
+  footer link is labelled Stux.Games
+
+### Removed
+
+- **The Stux.Games Games monitor**: games.stux.games now only redirects to stux.games, which has its own monitor.
+  Its uptime history stays in `data/`, and the README's table drops it at the next check
+
 ## v26.12.11
 
 ### Changed
