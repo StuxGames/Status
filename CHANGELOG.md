@@ -4,6 +4,12 @@ All notable changes to Stux.Games' status page (status.stux.games) are documente
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.11
+
+### Changed
+
+- **Purrxel Flow is now Purrxel Parade.** The monitor is renamed and checks the health check at its new address, purrxel-parade.stux.games/api/health. It keeps its old slug, `purrxel-flow`, so its uptime history and data folder carry on and the Games list's status badge still finds it. The README's list of what's monitored says so too
+
 ## v26.11.21
 
 ### Fixed
