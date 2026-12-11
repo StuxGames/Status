@@ -4,6 +4,12 @@ All notable changes to Stux.Games' status page (status.stux.games) are documente
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.11-4
+
+### Added
+
+- A **MultiPong** monitor in the Games group, checking its health endpoint now that the game is out
+
 ## v26.12.11-3
 
 ### Changed

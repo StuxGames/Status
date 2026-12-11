@@ -51,6 +51,10 @@ groups:
         slug: purrxel-flow   # kept from its old name, Purrxel Flow, so its uptime history carries on
         url: https://parade.purrxel.net/api/health
         description: The cosy snake-cat puzzle game (its health check)
+      - name: MultiPong
+        slug: multipong
+        url: https://multipong.stux.games/api/health
+        description: The paddle-and-ball game for up to four players (its health check)
 
   - name: Shared
     description: The media every Stux.Games site relies on.
