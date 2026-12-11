@@ -23,7 +23,6 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
 | Stux.Games | [Stux.Games](https://stux.games/) | **Down** | 91.66% | 99.24% | 99.84% | 354 ms |
-| Stux.Games | [Stux.Games Games](https://games.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 213 ms |
 | Games | [Purrxel Parade](https://purrxel-parade.stux.games/api/health) | Up | 100.00% | 100.00% | 100.00% | 910 ms |
 | Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 375 ms |
 | Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 152 ms |
