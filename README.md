@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://games.stux.games/assets/img/games/stux-games-status.png" height="100" alt="Stux.Games Status icon">
+  <img src="https://stux.games/assets/img/games/stux-games-status.png" height="100" alt="Stux.Games Status icon">
 </p>
 
 # Stux.Games Status
@@ -35,7 +35,7 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 GitHup checks each monitor in [`.githup.yml`](.githup.yml) regularly. The workflow asks GitHub for a run every 5 minutes, but GitHub runs schedules best-effort and often less often (a late run checks up to 4 times, 5 minutes apart, to fill the gap), so the status page shows the real check rhythm over the last 24 hours:
 
-- **Stux.Games:** the stux.games homepage and the games.stux.games directory
+- **Stux.Games:** the stux.games website, which lists every game and tool
 - **Games:** Purrxel Parade (formerly Purrxel Flow), through its health check at purrxel-parade.stux.games/api/health
 - **Shared:** the Stux.Games media CDN
 - **Templates:** gamepage.stux.games, soonpage.stux.games and maintenancepage.stux.games
