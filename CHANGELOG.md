@@ -4,6 +4,13 @@ All notable changes to Stux.Games' status page (status.stux.games) are documente
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.11-3
+
+### Changed
+
+- **Purrxel Parade's monitor checks its new address**, parade.purrxel.net/api/health. It keeps its `purrxel-flow` slug,
+  so its uptime history carries on
+
 ## v26.12.11-2
 
 ### Added

@@ -49,7 +49,7 @@ groups:
     monitors:
       - name: Purrxel Parade
         slug: purrxel-flow   # kept from its old name, Purrxel Flow, so its uptime history carries on
-        url: https://purrxel-parade.stux.games/api/health
+        url: https://parade.purrxel.net/api/health
         description: The cosy snake-cat puzzle game (its health check)
 
   - name: Shared

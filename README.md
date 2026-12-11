@@ -23,7 +23,7 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
 | Stux.Games | [Stux.Games](https://stux.games/) | Up | 93.75% | 99.27% | 99.84% | 483 ms |
-| Games | [Purrxel Parade](https://purrxel-parade.stux.games/api/health) | Up | 100.00% | 100.00% | 100.00% | 885 ms |
+| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 100.00% | 100.00% | 100.00% | 885 ms |
 | Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 383 ms |
 | Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 222 ms |
 | Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 211 ms |
@@ -35,7 +35,7 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 GitHup checks each monitor in [`.githup.yml`](.githup.yml) regularly. The workflow asks GitHub for a run every 5 minutes, but GitHub runs schedules best-effort and often less often (a late run checks up to 4 times, 5 minutes apart, to fill the gap), so the status page shows the real check rhythm over the last 24 hours:
 
 - **Stux.Games:** the stux.games website, which lists every game and tool, and the arcade at arcade.stux.games
-- **Games:** Purrxel Parade (formerly Purrxel Flow), through its health check at purrxel-parade.stux.games/api/health
+- **Games:** Purrxel Parade (formerly Purrxel Flow), through its health check at parade.purrxel.net/api/health
 - **Shared:** the Stux.Games media CDN
 - **Templates:** gamepage.stux.games, soonpage.stux.games and maintenancepage.stux.games
 
