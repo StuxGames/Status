@@ -18,18 +18,18 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 <!-- githup:start -->
 <!-- This table is written by GitHup (https://github.com/StuxGroup/GitHup); edits here are overwritten. -->
 
-**Partial outage** · [Live status page](https://status.stux.games/)
+**All systems operational** · [Live status page](https://status.stux.games/)
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Stux.Games | [Stux.Games](https://stux.games/) | **Down** | 93.75% | 94.69% | 99.04% | 716 ms |
-| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | **Down** | 93.75% | 86.11% | 86.11% | 864 ms |
-| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | **Down** | 93.75% | 95.57% | 99.09% | 660 ms |
-| Games | [MultiPong](https://multipong.stux.games/api/health) | **Down** | 93.75% | 84.37% | 84.37% | 781 ms |
-| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 269 ms |
-| Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 151 ms |
-| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 190 ms |
-| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 178 ms |
+| Stux.Games | [Stux.Games](https://stux.games/) | Up | 93.75% | 94.69% | 99.03% | 730 ms |
+| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | Up | 93.75% | 87.50% | 87.50% | 830 ms |
+| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 93.75% | 95.57% | 99.10% | 679 ms |
+| Games | [MultiPong](https://multipong.stux.games/api/health) | Up | 93.75% | 86.11% | 86.11% | 729 ms |
+| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 272 ms |
+| Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 135 ms |
+| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 194 ms |
+| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 155 ms |
 <!-- githup:end -->
 
 ## What's monitored
