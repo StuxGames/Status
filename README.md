@@ -22,14 +22,14 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Stux.Games | [Stux.Games](https://stux.games/) | Up | 61.90% | 87.94% | 96.28% | 1016 ms |
-| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | Up | 61.90% | 87.94% | 86.62% | 1068 ms |
-| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 61.90% | 87.94% | 96.45% | 714 ms |
-| Games | [MultiPong](https://multipong.stux.games/api/health) | Up | 61.90% | 87.94% | 86.27% | 753 ms |
-| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 275 ms |
+| Stux.Games | [Stux.Games](https://stux.games/) | Up | 60.00% | 88.59% | 96.28% | 1094 ms |
+| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | Up | 60.00% | 88.59% | 87.27% | 1137 ms |
+| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 60.00% | 88.59% | 96.45% | 713 ms |
+| Games | [MultiPong](https://multipong.stux.games/api/health) | Up | 60.00% | 88.59% | 86.95% | 793 ms |
+| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 285 ms |
 | Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 166 ms |
-| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 157 ms |
-| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 154 ms |
+| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 147 ms |
+| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 153 ms |
 <!-- githup:end -->
 
 ## What's monitored
