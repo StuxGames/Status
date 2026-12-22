@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1797905485,
+ "updated": 1797905784,
  "name": "Stux.Games Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 830,
-   "checked_at": 1797905484,
+   "ms": 671,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1797789395,
     "from": "down",
@@ -20,23 +20,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 90.61,
-    "30d": 95.779,
+    "7d": 90.654,
+    "30d": 95.786,
     "90d": 98.779,
     "all": 98.779
    },
    "avg_ms": {
-    "24h": 830,
-    "7d": 873,
+    "24h": 825,
+    "7d": 872,
     "30d": 647,
     "90d": 571,
     "all": 571
    },
    "totals": {
-    "checks": 2130,
-    "available": 2104,
-    "ms_sum": 1201958,
-    "ms_n": 2104,
+    "checks": 2131,
+    "available": 2105,
+    "ms_sum": 1202629,
+    "ms_n": 2105,
     "first": 1791482215
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://arcade.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 672,
-   "checked_at": 1797905484,
+   "ms": 664,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1797789395,
     "from": "down",
@@ -56,23 +56,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 90.61,
-    "30d": 90.566,
-    "90d": 90.566,
-    "all": 90.566
+    "7d": 90.654,
+    "30d": 90.601,
+    "90d": 90.601,
+    "all": 90.601
    },
    "avg_ms": {
-    "24h": 833,
-    "7d": 856,
-    "30d": 851,
-    "90d": 851,
-    "all": 851
+    "24h": 827,
+    "7d": 855,
+    "30d": 850,
+    "90d": 850,
+    "all": 850
    },
    "totals": {
-    "checks": 265,
-    "available": 240,
-    "ms_sum": 204128,
-    "ms_n": 240,
+    "checks": 266,
+    "available": 241,
+    "ms_sum": 204792,
+    "ms_n": 241,
     "first": 1796959089
    },
    "incident": null
@@ -83,8 +83,8 @@
    "url": "https://parade.purrxel.net/api/health",
    "status": "up",
    "code": 200,
-   "ms": 570,
-   "checked_at": 1797905484,
+   "ms": 538,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1797789395,
     "from": "down",
@@ -92,23 +92,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 90.61,
-    "30d": 95.941,
-    "90d": 96.811,
-    "all": 96.811
+    "7d": 90.654,
+    "30d": 95.948,
+    "90d": 96.815,
+    "all": 96.815
    },
    "avg_ms": {
-    "24h": 699,
-    "7d": 713,
+    "24h": 693,
+    "7d": 712,
     "30d": 789,
     "90d": 818,
     "all": 818
    },
    "totals": {
-    "checks": 784,
-    "available": 759,
-    "ms_sum": 621148,
-    "ms_n": 759,
+    "checks": 785,
+    "available": 760,
+    "ms_sum": 621686,
+    "ms_n": 760,
     "first": 1794777171
    },
    "incident": null
@@ -119,8 +119,8 @@
    "url": "https://multipong.stux.games/api/health",
    "status": "up",
    "code": 200,
-   "ms": 567,
-   "checked_at": 1797905484,
+   "ms": 707,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1797789395,
     "from": "down",
@@ -128,23 +128,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 90.61,
-    "30d": 90.421,
-    "90d": 90.421,
-    "all": 90.421
+    "7d": 90.654,
+    "30d": 90.458,
+    "90d": 90.458,
+    "all": 90.458
    },
    "avg_ms": {
-    "24h": 852,
+    "24h": 847,
     "7d": 766,
     "30d": 762,
     "90d": 762,
     "all": 762
    },
    "totals": {
-    "checks": 261,
-    "available": 236,
-    "ms_sum": 179893,
-    "ms_n": 236,
+    "checks": 262,
+    "available": 237,
+    "ms_sum": 180600,
+    "ms_n": 237,
     "first": 1796973426
    },
    "incident": null
@@ -155,8 +155,8 @@
    "url": "https://global.media.stux.games/icon.png",
    "status": "up",
    "code": 200,
-   "ms": 229,
-   "checked_at": 1797905484,
+   "ms": 254,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1791482215,
     "from": null,
@@ -173,14 +173,14 @@
     "24h": 240,
     "7d": 305,
     "30d": 321,
-    "90d": 375,
-    "all": 375
+    "90d": 374,
+    "all": 374
    },
    "totals": {
-    "checks": 2130,
-    "available": 2130,
-    "ms_sum": 797694,
-    "ms_n": 2130,
+    "checks": 2131,
+    "available": 2131,
+    "ms_sum": 797948,
+    "ms_n": 2131,
     "first": 1791482215
    },
    "incident": null
@@ -191,8 +191,8 @@
    "url": "https://gamepage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 91,
-   "checked_at": 1797905484,
+   "ms": 159,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -206,17 +206,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 209,
+    "24h": 207,
     "7d": 206,
     "30d": 201,
     "90d": 211,
     "all": 211
    },
    "totals": {
-    "checks": 1049,
-    "available": 1049,
-    "ms_sum": 221444,
-    "ms_n": 1049,
+    "checks": 1050,
+    "available": 1050,
+    "ms_sum": 221603,
+    "ms_n": 1050,
     "first": 1794001692
    },
    "incident": null
@@ -227,8 +227,8 @@
    "url": "https://soonpage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 83,
-   "checked_at": 1797905484,
+   "ms": 133,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -242,17 +242,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 189,
+    "24h": 187,
     "7d": 194,
     "30d": 205,
     "90d": 215,
     "all": 215
    },
    "totals": {
-    "checks": 1049,
-    "available": 1049,
-    "ms_sum": 225174,
-    "ms_n": 1049,
+    "checks": 1050,
+    "available": 1050,
+    "ms_sum": 225307,
+    "ms_n": 1050,
     "first": 1794001692
    },
    "incident": null
@@ -263,8 +263,8 @@
    "url": "https://maintenancepage.stux.games/",
    "status": "up",
    "code": 200,
-   "ms": 177,
-   "checked_at": 1797905484,
+   "ms": 175,
+   "checked_at": 1797905784,
    "last_change": {
     "at": 1794001692,
     "from": null,
@@ -278,17 +278,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 198,
+    "24h": 197,
     "7d": 199,
     "30d": 206,
     "90d": 215,
     "all": 215
    },
    "totals": {
-    "checks": 1049,
-    "available": 1049,
-    "ms_sum": 225161,
-    "ms_n": 1049,
+    "checks": 1050,
+    "available": 1050,
+    "ms_sum": 225336,
+    "ms_n": 1050,
     "first": 1794001692
    },
    "incident": null
@@ -296,7 +296,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 26,
-  "every": 3236
+  "checks": 27,
+  "every": 3123
  }
 }
