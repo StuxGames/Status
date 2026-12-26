@@ -22,14 +22,14 @@ Updated by GitHup whenever the status page is rebuilt (hourly, and when a status
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Stux.Games | [Stux.Games](https://stux.games/) | Up | 89.18% | 96.06% | 95.26% | 846 ms |
-| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | Up | 89.18% | 96.06% | 92.46% | 802 ms |
-| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 89.18% | 96.06% | 95.41% | 685 ms |
-| Games | [MultiPong](https://multipong.stux.games/api/health) | Up | 89.18% | 96.06% | 92.38% | 728 ms |
-| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 220 ms |
-| Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 171 ms |
-| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 176 ms |
-| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 181 ms |
+| Stux.Games | [Stux.Games](https://stux.games/) | Up | 100.00% | 96.00% | 95.28% | 857 ms |
+| Stux.Games | [Stux.Games Arcade](https://arcade.stux.games/) | Up | 100.00% | 96.00% | 92.61% | 801 ms |
+| Games | [Purrxel Parade](https://parade.purrxel.net/api/health) | Up | 100.00% | 96.00% | 95.44% | 708 ms |
+| Games | [MultiPong](https://multipong.stux.games/api/health) | Up | 100.00% | 96.00% | 92.53% | 730 ms |
+| Shared | [Stux.Games Media CDN](https://global.media.stux.games/icon.png) | Up | 100.00% | 100.00% | 100.00% | 204 ms |
+| Templates | [Stux.Games Gamepage](https://gamepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 169 ms |
+| Templates | [Stux.Games Soonpage](https://soonpage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 165 ms |
+| Templates | [Stux.Games Maintenancepage](https://maintenancepage.stux.games/) | Up | 100.00% | 100.00% | 100.00% | 190 ms |
 <!-- githup:end -->
 
 ## What's monitored
